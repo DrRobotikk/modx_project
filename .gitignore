@@ -1,0 +1,9 @@
+/core/cache
+/core/packages
+/assests/cache
+/config.core.php
+/core/config/config.inc.php
+/manager/config.core.php
+/connectors/config.core.php
+
+
